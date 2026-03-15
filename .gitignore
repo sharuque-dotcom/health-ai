@@ -1,0 +1,34 @@
+# Local secrets — never commit
+local.properties
+*.keystore
+*.jks
+
+# Android
+.gradle/
+build/
+app/build/
+*.apk
+*.aab
+*.dex
+.idea/
+*.iml
+.DS_Store
+captures/
+.externalNativeBuild/
+.cxx/
+*.orig
+
+# Kotlin
+*.class
+
+# Data directories (personal health data — never commit)
+data/dna/
+data/conversations/
+data/journal/
+
+# Sol file backup (personal — keep locally)
+sol.md.bak
+
+# OS
+Thumbs.db
+*.log

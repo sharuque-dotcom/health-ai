@@ -1,0 +1,11 @@
+# Copy this file to local.properties and fill in your keys
+# NEVER commit local.properties
+
+# Claude API Key — get from https://console.anthropic.com
+CLAUDE_API_KEY=your_claude_api_key_here
+
+# Oura Ring Personal Access Token — get from https://cloud.ouraring.com/personal-access-tokens
+OURA_API_KEY=your_oura_personal_access_token_here
+
+# Android SDK location
+sdk.dir=/path/to/your/Android/sdk
