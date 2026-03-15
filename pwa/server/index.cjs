@@ -136,12 +136,13 @@ app.post('/api/claude/message', (req, res) => {
 
 // ─── Oura API Proxy ───────────────────────────────────────────────────────────
 
-app.get('/api/oura/:path(*)', (req, res) => {
+app.get('/api/oura/*ouraPath', (req, res) => {
   const apiKey = process.env.OURA_API_KEY
   if (!apiKey) return res.status(500).json({ error: 'OURA_API_KEY not configured' })
 
+  const subpath = req.params.ouraPath
   const queryString = new URLSearchParams(req.query).toString()
-  const ouraPath = `/v2/usercollection/${req.params.path}${queryString ? '?' + queryString : ''}`
+  const ouraPath = `/v2/usercollection/${subpath}${queryString ? '?' + queryString : ''}`
 
   const options = {
     hostname: 'api.ouraring.com',
