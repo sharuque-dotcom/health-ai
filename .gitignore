@@ -29,6 +29,9 @@ data/journal/
 # Sol file backup (personal — keep locally)
 sol.md.bak
 
+# Vite cache
+.vite/
+
 # OS
 Thumbs.db
 *.log
